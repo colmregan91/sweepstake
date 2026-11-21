@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-08T18:29:25Z",
+  "generatedUtc": "2026-11-21T16:01:45Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -76,7 +76,7 @@
     "197717": {
       "name": "Dominic Calvert-Lewin",
       "goals": 3,
-      "assists": 1
+      "assists": 2
     },
     "257206": {
       "name": "Dominik Szoboszlai",
@@ -90,7 +90,7 @@
     },
     "102368": {
       "name": "Evanilson",
-      "goals": 5,
+      "goals": 6,
       "assists": 4
     },
     "303748": {
@@ -156,7 +156,7 @@
     "265653": {
       "name": "Morgan Rogers",
       "goals": 5,
-      "assists": 1
+      "assists": 2
     },
     "132659": {
       "name": "Pascal Groß",
@@ -166,7 +166,7 @@
     "268533": {
       "name": "Pedro Porro",
       "goals": 0,
-      "assists": 0
+      "assists": 1
     },
     "250787": {
       "name": "Phil Foden",
