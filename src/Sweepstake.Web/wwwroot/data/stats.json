@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-21T18:05:48Z",
+  "generatedUtc": "2026-11-21T19:06:19Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -146,7 +146,7 @@
     "203669": {
       "name": "Martin Ødegaard",
       "goals": 3,
-      "assists": 0
+      "assists": 1
     },
     "243396": {
       "name": "Morgan Gibbs-White",
