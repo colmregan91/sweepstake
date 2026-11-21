@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-21T16:01:45Z",
+  "generatedUtc": "2026-11-21T17:55:41Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -75,7 +75,7 @@
     },
     "197717": {
       "name": "Dominic Calvert-Lewin",
-      "goals": 3,
+      "goals": 4,
       "assists": 2
     },
     "257206": {
@@ -101,7 +101,7 @@
     "194801": {
       "name": "Harry Wilson",
       "goals": 0,
-      "assists": 0
+      "assists": 1
     },
     "287869": {
       "name": "Igor Jesus",
