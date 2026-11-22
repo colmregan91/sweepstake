@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "updatedUtc": "2026-11-21T19:06:19Z",
-  "lastSweepUtc": "2026-11-21T19:06:19Z",
+  "updatedUtc": "2026-11-22T17:01:19Z",
+  "lastSweepUtc": "2026-11-22T17:01:19Z",
   "fixtures": {
     "401879322": {
       "firstSeenUtc": "2026-08-22T23:17:23Z",
@@ -1901,7 +1901,7 @@
     },
     "401879233": {
       "firstSeenUtc": "2026-11-21T16:01:45Z",
-      "lastReadUtc": "2026-11-21T19:06:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
       "players": {
         "175063": {
           "goals": 0,
@@ -1923,7 +1923,7 @@
     },
     "401879238": {
       "firstSeenUtc": "2026-11-21T16:01:45Z",
-      "lastReadUtc": "2026-11-21T19:06:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
       "players": {
         "134190": {
           "goals": 0,
@@ -1949,7 +1949,7 @@
     },
     "401879236": {
       "firstSeenUtc": "2026-11-21T16:01:45Z",
-      "lastReadUtc": "2026-11-21T19:06:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
       "players": {
         "296395": {
           "goals": 0,
@@ -1971,7 +1971,7 @@
     },
     "401878754": {
       "firstSeenUtc": "2026-11-21T16:01:45Z",
-      "lastReadUtc": "2026-11-21T19:06:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
       "players": {
         "194450": {
           "goals": 0,
@@ -1985,7 +1985,7 @@
     },
     "401878756": {
       "firstSeenUtc": "2026-11-21T16:01:45Z",
-      "lastReadUtc": "2026-11-21T19:06:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
       "players": {
         "386992": {
           "goals": 0,
@@ -1995,7 +1995,7 @@
     },
     "401879232": {
       "firstSeenUtc": "2026-11-21T17:55:41Z",
-      "lastReadUtc": "2026-11-21T19:06:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
       "players": {
         "218522": {
           "goals": 0,
@@ -2014,6 +2014,46 @@
           "assists": 0
         },
         "224077": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
+    },
+    "401878755": {
+      "firstSeenUtc": "2026-11-22T17:01:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
+      "players": {
+        "235662": {
+          "goals": 0,
+          "assists": 0
+        },
+        "124091": {
+          "goals": 0,
+          "assists": 0
+        },
+        "271170": {
+          "goals": 0,
+          "assists": 0
+        },
+        "257206": {
+          "goals": 1,
+          "assists": 0
+        },
+        "303748": {
+          "goals": 1,
+          "assists": 0
+        },
+        "193297": {
+          "goals": 0,
+          "assists": 0
+        }
+      }
+    },
+    "401879234": {
+      "firstSeenUtc": "2026-11-22T17:01:19Z",
+      "lastReadUtc": "2026-11-22T17:01:19Z",
+      "players": {
+        "132659": {
           "goals": 0,
           "assists": 0
         }
