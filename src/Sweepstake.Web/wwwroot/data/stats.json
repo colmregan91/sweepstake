@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-22T17:01:19Z",
+  "generatedUtc": "2026-11-22T18:23:17Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -96,7 +96,7 @@
     "303748": {
       "name": "Florian Wirtz",
       "goals": 2,
-      "assists": 3
+      "assists": 4
     },
     "194801": {
       "name": "Harry Wilson",
