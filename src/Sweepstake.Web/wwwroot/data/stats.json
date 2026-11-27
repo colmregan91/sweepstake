@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-27T21:12:45Z",
+  "generatedUtc": "2026-11-27T21:32:55Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -150,7 +150,7 @@
     },
     "243396": {
       "name": "Morgan Gibbs-White",
-      "goals": 2,
+      "goals": 3,
       "assists": 3
     },
     "265653": {
