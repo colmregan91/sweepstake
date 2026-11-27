@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-22T18:23:17Z",
+  "generatedUtc": "2026-11-27T20:07:14Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -71,7 +71,7 @@
     "146679": {
       "name": "Daniel Muñoz",
       "goals": 0,
-      "assists": 1
+      "assists": 2
     },
     "197717": {
       "name": "Dominic Calvert-Lewin",
@@ -105,7 +105,7 @@
     },
     "287869": {
       "name": "Igor Jesus",
-      "goals": 1,
+      "goals": 2,
       "assists": 0
     },
     "301894": {
