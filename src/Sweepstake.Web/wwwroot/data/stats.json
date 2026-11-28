@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-27T21:32:55Z",
+  "generatedUtc": "2026-11-28T17:45:58Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -66,7 +66,7 @@
     "315530": {
       "name": "Dango Ouattara",
       "goals": 1,
-      "assists": 0
+      "assists": 3
     },
     "146679": {
       "name": "Daniel Muñoz",
@@ -75,7 +75,7 @@
     },
     "197717": {
       "name": "Dominic Calvert-Lewin",
-      "goals": 4,
+      "goals": 5,
       "assists": 2
     },
     "257206": {
