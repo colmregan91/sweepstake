@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-28T18:47:05Z",
+  "generatedUtc": "2026-11-29T13:12:27Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -80,7 +80,7 @@
     },
     "257206": {
       "name": "Dominik Szoboszlai",
-      "goals": 2,
+      "goals": 3,
       "assists": 1
     },
     "253989": {
@@ -96,7 +96,7 @@
     "303748": {
       "name": "Florian Wirtz",
       "goals": 2,
-      "assists": 4
+      "assists": 5
     },
     "194801": {
       "name": "Harry Wilson",
