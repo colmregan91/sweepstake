@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-29T13:12:27Z",
+  "generatedUtc": "2026-11-29T19:06:09Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -85,13 +85,13 @@
     },
     "253989": {
       "name": "Erling Haaland",
-      "goals": 9,
+      "goals": 10,
       "assists": 0
     },
     "102368": {
       "name": "Evanilson",
       "goals": 6,
-      "assists": 4
+      "assists": 5
     },
     "303748": {
       "name": "Florian Wirtz",
@@ -115,7 +115,7 @@
     },
     "194450": {
       "name": "James Maddison",
-      "goals": 1,
+      "goals": 3,
       "assists": 0
     },
     "241187": {
@@ -140,7 +140,7 @@
     },
     "231182": {
       "name": "Kai Havertz",
-      "goals": 3,
+      "goals": 4,
       "assists": 1
     },
     "203669": {
