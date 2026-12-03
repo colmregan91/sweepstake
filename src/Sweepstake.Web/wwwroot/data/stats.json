@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-29T19:06:09Z",
+  "generatedUtc": "2026-12-03T03:46:44Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -41,7 +41,7 @@
     "271170": {
       "name": "Bryan Mbeumo",
       "goals": 4,
-      "assists": 0
+      "assists": 1
     },
     "280555": {
       "name": "Bukayo Saka",
@@ -65,7 +65,7 @@
     },
     "315530": {
       "name": "Dango Ouattara",
-      "goals": 1,
+      "goals": 2,
       "assists": 3
     },
     "146679": {
@@ -85,7 +85,7 @@
     },
     "253989": {
       "name": "Erling Haaland",
-      "goals": 10,
+      "goals": 11,
       "assists": 0
     },
     "102368": {
@@ -95,7 +95,7 @@
     },
     "303748": {
       "name": "Florian Wirtz",
-      "goals": 2,
+      "goals": 3,
       "assists": 5
     },
     "194801": {
@@ -120,7 +120,7 @@
     },
     "241187": {
       "name": "Jean-Philippe Mateta",
-      "goals": 0,
+      "goals": 1,
       "assists": 0
     },
     "386992": {
@@ -136,7 +136,7 @@
     "283672": {
       "name": "Jérémy Doku",
       "goals": 1,
-      "assists": 1
+      "assists": 2
     },
     "231182": {
       "name": "Kai Havertz",
@@ -151,7 +151,7 @@
     "243396": {
       "name": "Morgan Gibbs-White",
       "goals": 3,
-      "assists": 3
+      "assists": 4
     },
     "265653": {
       "name": "Morgan Rogers",
@@ -176,7 +176,7 @@
     "301166": {
       "name": "Thierno Barry",
       "goals": 6,
-      "assists": 1
+      "assists": 2
     },
     "258906": {
       "name": "Viktor Gyökeres",
