@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-03T03:46:44Z",
+  "generatedUtc": "2026-12-05T18:43:03Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -30,8 +30,8 @@
     },
     "124091": {
       "name": "Bruno Fernandes",
-      "goals": 4,
-      "assists": 2
+      "goals": 5,
+      "assists": 4
     },
     "218522": {
       "name": "Bruno Guimarães",
@@ -75,7 +75,7 @@
     },
     "197717": {
       "name": "Dominic Calvert-Lewin",
-      "goals": 5,
+      "goals": 7,
       "assists": 2
     },
     "257206": {
@@ -120,7 +120,7 @@
     },
     "241187": {
       "name": "Jean-Philippe Mateta",
-      "goals": 1,
+      "goals": 3,
       "assists": 0
     },
     "386992": {
