@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-06T00:37:17Z",
+  "generatedUtc": "2026-12-06T17:24:53Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -175,7 +175,7 @@
     },
     "301166": {
       "name": "Thierno Barry",
-      "goals": 6,
+      "goals": 7,
       "assists": 2
     },
     "258906": {
