@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-05T20:46:14Z",
+  "generatedUtc": "2026-12-06T00:37:17Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -110,7 +110,7 @@
     },
     "301894": {
       "name": "Igor Thiago",
-      "goals": 2,
+      "goals": 3,
       "assists": 2
     },
     "194450": {
