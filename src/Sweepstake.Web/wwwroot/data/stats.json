@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-06T17:24:53Z",
+  "generatedUtc": "2026-12-12T19:37:21Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -60,7 +60,7 @@
     },
     "296395": {
       "name": "Cole Palmer",
-      "goals": 3,
+      "goals": 4,
       "assists": 3
     },
     "315530": {
@@ -85,7 +85,7 @@
     },
     "253989": {
       "name": "Erling Haaland",
-      "goals": 12,
+      "goals": 13,
       "assists": 0
     },
     "102368": {
@@ -136,7 +136,7 @@
     "283672": {
       "name": "Jérémy Doku",
       "goals": 1,
-      "assists": 2
+      "assists": 3
     },
     "231182": {
       "name": "Kai Havertz",
@@ -155,7 +155,7 @@
     },
     "265653": {
       "name": "Morgan Rogers",
-      "goals": 5,
+      "goals": 6,
       "assists": 2
     },
     "132659": {
