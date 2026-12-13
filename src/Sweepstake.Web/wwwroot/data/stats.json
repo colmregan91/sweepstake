@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-12T19:37:21Z",
+  "generatedUtc": "2026-12-13T19:02:14Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -35,7 +35,7 @@
     },
     "218522": {
       "name": "Bruno Guimarães",
-      "goals": 2,
+      "goals": 3,
       "assists": 0
     },
     "271170": {
@@ -125,8 +125,8 @@
     },
     "386992": {
       "name": "Johan Manzambi",
-      "goals": 2,
-      "assists": 4
+      "goals": 3,
+      "assists": 5
     },
     "284960": {
       "name": "João Pedro",
@@ -140,12 +140,12 @@
     },
     "231182": {
       "name": "Kai Havertz",
-      "goals": 4,
+      "goals": 5,
       "assists": 1
     },
     "203669": {
       "name": "Martin Ødegaard",
-      "goals": 3,
+      "goals": 5,
       "assists": 1
     },
     "243396": {
@@ -160,7 +160,7 @@
     },
     "132659": {
       "name": "Pascal Groß",
-      "goals": 4,
+      "goals": 5,
       "assists": 4
     },
     "268533": {
