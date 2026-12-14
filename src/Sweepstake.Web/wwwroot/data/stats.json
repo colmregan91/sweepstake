@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-13T19:02:14Z",
+  "generatedUtc": "2026-12-14T00:11:47Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -40,7 +40,7 @@
     },
     "271170": {
       "name": "Bryan Mbeumo",
-      "goals": 4,
+      "goals": 5,
       "assists": 1
     },
     "280555": {
@@ -120,7 +120,7 @@
     },
     "241187": {
       "name": "Jean-Philippe Mateta",
-      "goals": 3,
+      "goals": 5,
       "assists": 0
     },
     "386992": {
