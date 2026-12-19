@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-19T15:51:59Z",
+  "generatedUtc": "2026-12-19T16:42:20Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -75,7 +75,7 @@
     },
     "197717": {
       "name": "Dominic Calvert-Lewin",
-      "goals": 7,
+      "goals": 8,
       "assists": 2
     },
     "257206": {
@@ -85,7 +85,7 @@
     },
     "253989": {
       "name": "Erling Haaland",
-      "goals": 14,
+      "goals": 15,
       "assists": 0
     },
     "102368": {
