@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-19T17:29:34Z",
+  "generatedUtc": "2026-12-19T20:10:01Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -55,7 +55,7 @@
     },
     "249524": {
       "name": "Cody Gakpo",
-      "goals": 1,
+      "goals": 3,
       "assists": 3
     },
     "296395": {
@@ -96,7 +96,7 @@
     "303748": {
       "name": "Florian Wirtz",
       "goals": 3,
-      "assists": 5
+      "assists": 6
     },
     "194801": {
       "name": "Harry Wilson",
@@ -115,7 +115,7 @@
     },
     "194450": {
       "name": "James Maddison",
-      "goals": 3,
+      "goals": 4,
       "assists": 0
     },
     "241187": {
