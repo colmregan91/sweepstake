@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-14T00:11:47Z",
+  "generatedUtc": "2026-12-19T12:40:42Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -65,7 +65,7 @@
     },
     "315530": {
       "name": "Dango Ouattara",
-      "goals": 2,
+      "goals": 3,
       "assists": 3
     },
     "146679": {
@@ -111,7 +111,7 @@
     "301894": {
       "name": "Igor Thiago",
       "goals": 3,
-      "assists": 2
+      "assists": 3
     },
     "194450": {
       "name": "James Maddison",
