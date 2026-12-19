@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-19T17:08:42Z",
+  "generatedUtc": "2026-12-19T17:29:34Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -101,7 +101,7 @@
     "194801": {
       "name": "Harry Wilson",
       "goals": 0,
-      "assists": 1
+      "assists": 2
     },
     "287869": {
       "name": "Igor Jesus",
