@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-19T20:10:01Z",
+  "generatedUtc": "2026-12-20T16:01:47Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -160,7 +160,7 @@
     },
     "132659": {
       "name": "Pascal Groß",
-      "goals": 5,
+      "goals": 6,
       "assists": 4
     },
     "268533": {
