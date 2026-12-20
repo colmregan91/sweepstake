@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-20T17:22:24Z",
+  "generatedUtc": "2026-12-20T17:42:34Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -140,7 +140,7 @@
     },
     "231182": {
       "name": "Kai Havertz",
-      "goals": 5,
+      "goals": 6,
       "assists": 1
     },
     "203669": {
