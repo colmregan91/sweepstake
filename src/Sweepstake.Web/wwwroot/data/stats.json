@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-20T17:47:37Z",
+  "generatedUtc": "2026-12-21T20:14:00Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -126,7 +126,7 @@
     "386992": {
       "name": "Johan Manzambi",
       "goals": 3,
-      "assists": 5
+      "assists": 6
     },
     "284960": {
       "name": "João Pedro",
