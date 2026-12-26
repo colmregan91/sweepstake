@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-26T18:19:09Z",
+  "generatedUtc": "2026-12-26T20:44:20Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -85,7 +85,7 @@
     },
     "253989": {
       "name": "Erling Haaland",
-      "goals": 15,
+      "goals": 16,
       "assists": 0
     },
     "102368": {
