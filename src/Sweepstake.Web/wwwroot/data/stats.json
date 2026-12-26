@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-26T20:44:20Z",
+  "generatedUtc": "2026-12-26T20:49:24Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -86,7 +86,7 @@
     "253989": {
       "name": "Erling Haaland",
       "goals": 16,
-      "assists": 0
+      "assists": 1
     },
     "102368": {
       "name": "Evanilson",
@@ -135,7 +135,7 @@
     },
     "283672": {
       "name": "Jérémy Doku",
-      "goals": 1,
+      "goals": 2,
       "assists": 3
     },
     "231182": {
