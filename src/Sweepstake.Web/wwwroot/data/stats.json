@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-26T16:48:36Z",
+  "generatedUtc": "2026-12-26T18:19:09Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -81,7 +81,7 @@
     "257206": {
       "name": "Dominik Szoboszlai",
       "goals": 3,
-      "assists": 1
+      "assists": 2
     },
     "253989": {
       "name": "Erling Haaland",
