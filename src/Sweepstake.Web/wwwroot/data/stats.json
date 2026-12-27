@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-27T15:41:55Z",
+  "generatedUtc": "2026-12-27T17:39:14Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -190,7 +190,7 @@
     },
     "193297": {
       "name": "Youri Tielemans",
-      "goals": 1,
+      "goals": 2,
       "assists": 1
     }
   }
