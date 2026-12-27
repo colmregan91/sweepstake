@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-26T20:49:24Z",
+  "generatedUtc": "2026-12-27T15:41:55Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -61,7 +61,7 @@
     "296395": {
       "name": "Cole Palmer",
       "goals": 4,
-      "assists": 3
+      "assists": 4
     },
     "315530": {
       "name": "Dango Ouattara",
@@ -130,7 +130,7 @@
     },
     "284960": {
       "name": "João Pedro",
-      "goals": 5,
+      "goals": 8,
       "assists": 3
     },
     "283672": {
@@ -156,7 +156,7 @@
     "265653": {
       "name": "Morgan Rogers",
       "goals": 6,
-      "assists": 2
+      "assists": 3
     },
     "132659": {
       "name": "Pascal Groß",
