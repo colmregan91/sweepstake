@@ -1,7 +1,7 @@
 {
   "season": "2026",
-  "updatedUtc": "2026-12-27T17:39:14Z",
-  "lastSweepUtc": "2026-12-27T17:39:14Z",
+  "updatedUtc": "2026-12-27T17:44:16Z",
+  "lastSweepUtc": "2026-12-27T17:44:16Z",
   "fixtures": {
     "401879322": {
       "firstSeenUtc": "2026-08-22T23:17:23Z",
@@ -3125,11 +3125,11 @@
     },
     "401879195": {
       "firstSeenUtc": "2026-12-27T15:41:55Z",
-      "lastReadUtc": "2026-12-27T17:39:14Z",
+      "lastReadUtc": "2026-12-27T17:44:16Z",
       "players": {
         "124091": {
           "goals": 0,
-          "assists": 0
+          "assists": 1
         },
         "271170": {
           "goals": 0,
@@ -3155,7 +3155,7 @@
     },
     "401878736": {
       "firstSeenUtc": "2026-12-27T15:41:55Z",
-      "lastReadUtc": "2026-12-27T17:39:14Z",
+      "lastReadUtc": "2026-12-27T17:44:16Z",
       "players": {
         "296395": {
           "goals": 0,

@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-27T17:39:14Z",
+  "generatedUtc": "2026-12-27T17:44:16Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -31,7 +31,7 @@
     "124091": {
       "name": "Bruno Fernandes",
       "goals": 7,
-      "assists": 4
+      "assists": 5
     },
     "218522": {
       "name": "Bruno Guimarães",
