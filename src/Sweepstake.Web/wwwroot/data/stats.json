@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-29T19:36:54Z",
+  "generatedUtc": "2026-12-29T20:07:02Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -161,7 +161,7 @@
     "132659": {
       "name": "Pascal Groß",
       "goals": 6,
-      "assists": 4
+      "assists": 5
     },
     "268533": {
       "name": "Pedro Porro",
