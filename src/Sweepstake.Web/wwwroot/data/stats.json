@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-29T22:10:16Z",
+  "generatedUtc": "2026-12-30T19:36:59Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -41,7 +41,7 @@
     "271170": {
       "name": "Bryan Mbeumo",
       "goals": 5,
-      "assists": 1
+      "assists": 2
     },
     "280555": {
       "name": "Bukayo Saka",
@@ -111,7 +111,7 @@
     "301894": {
       "name": "Igor Thiago",
       "goals": 3,
-      "assists": 3
+      "assists": 4
     },
     "194450": {
       "name": "James Maddison",
