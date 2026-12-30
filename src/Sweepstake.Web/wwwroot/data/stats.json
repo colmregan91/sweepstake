@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-30T19:36:59Z",
+  "generatedUtc": "2026-12-30T20:12:10Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -141,7 +141,7 @@
     "231182": {
       "name": "Kai Havertz",
       "goals": 7,
-      "assists": 1
+      "assists": 2
     },
     "203669": {
       "name": "Martin Ødegaard",
