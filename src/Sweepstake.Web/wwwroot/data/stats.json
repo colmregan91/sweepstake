@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-30T20:17:13Z",
+  "generatedUtc": "2026-12-30T23:05:04Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -30,7 +30,7 @@
     },
     "124091": {
       "name": "Bruno Fernandes",
-      "goals": 7,
+      "goals": 8,
       "assists": 5
     },
     "218522": {
@@ -81,7 +81,7 @@
     "257206": {
       "name": "Dominik Szoboszlai",
       "goals": 3,
-      "assists": 2
+      "assists": 4
     },
     "253989": {
       "name": "Erling Haaland",
@@ -95,8 +95,8 @@
     },
     "303748": {
       "name": "Florian Wirtz",
-      "goals": 3,
-      "assists": 6
+      "goals": 4,
+      "assists": 8
     },
     "194801": {
       "name": "Harry Wilson",
@@ -130,7 +130,7 @@
     },
     "284960": {
       "name": "João Pedro",
-      "goals": 8,
+      "goals": 9,
       "assists": 3
     },
     "283672": {
@@ -150,13 +150,13 @@
     },
     "243396": {
       "name": "Morgan Gibbs-White",
-      "goals": 3,
+      "goals": 4,
       "assists": 4
     },
     "265653": {
       "name": "Morgan Rogers",
-      "goals": 6,
-      "assists": 3
+      "goals": 7,
+      "assists": 4
     },
     "132659": {
       "name": "Pascal Groß",
