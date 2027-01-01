@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-30T23:05:04Z",
+  "generatedUtc": "2027-01-01T20:13:20Z",
   "season": "2026",
   "source": "espn-core-api",
   "players": {
@@ -76,7 +76,7 @@
     "197717": {
       "name": "Dominic Calvert-Lewin",
       "goals": 10,
-      "assists": 2
+      "assists": 3
     },
     "257206": {
       "name": "Dominik Szoboszlai",
